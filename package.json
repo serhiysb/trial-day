@@ -1,0 +1,24 @@
+{
+  "name": "trialday",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "realm preview",
+    "build": "realm build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@redocly/realm": "^0.130.3",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "styled-components": "^5.3.11"
+  },
+  "devDependencies": {
+    "@redocly/cli": "^2.20.4",
+    "@types/styled-components": "^5.1.36"
+  }
+}

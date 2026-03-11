@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap");
+
+:root {
+  --font-family-base: "Lato", "Segoe UI", Arial, sans-serif;
+  --navbar-font-family: "Lato", "Segoe UI", Arial, sans-serif;
+}
+
+[data-component-name="Navbar/Navbar"] {
+  display: none !important;
+}
+
+.SkipContent__SkipContentLint-sc-1ntblyp-0 {
+  display: none !important;
+}

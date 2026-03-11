@@ -1,0 +1,11 @@
+breadcrumbs:
+  hide: true
+
+plugins:
+  - plugins/updated-at-plugin.js
+
+decorators:
+  updated-at-plugin/inject-updated-at: on
+
+openapi:
+  showExtensions: true
